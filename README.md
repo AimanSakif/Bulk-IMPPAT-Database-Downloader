@@ -28,6 +28,6 @@ Once the dependencies are installed, simply drag the .py script file into the Co
 
 or you may download it from here
 
-
+https://drive.google.com/file/d/1METFH8Jb-CU1CkM5Tyhxwo0sIotRHMmW/view?usp=sharing
 
 It’s that easy! 🚀 This tool is perfect for researchers in cheminformatics, pharmacognosy, drug discovery, and natural product chemistry. No more tedious copy‑pasting – just pure automation. If you are not able to run it, just take screenshot of the error and ask any AI to solve it, and do as the AI commands.
